@@ -3,27 +3,7 @@
    هوية بصرية جديدة — ذهبي وتراب فاخر
    ==================================================== */
 
-/* === الخطوط المحلية === */
-@font-face {
-    font-family: 'Bahij';
-    src: url('../fonts/Bahij_TheSansArabic-Plain.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-Plain.ttf') format('truetype');
-    font-weight: 400; font-style: normal; font-display: swap;
-}
-@font-face {
-    font-family: 'Bahij';
-    src: url('../fonts/Bahij_TheSansArabic-SemiBold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-SemiBold.ttf') format('truetype');
-    font-weight: 600; font-style: normal; font-display: swap;
-}
-@font-face {
-    font-family: 'Bahij';
-    src: url('../fonts/Bahij_TheSansArabic-Bold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-Bold.ttf') format('truetype');
-    font-weight: 700; font-style: normal; font-display: swap;
-}
-@font-face {
-    font-family: 'Bahij';
-    src: url('../fonts/Bahij_TheSansArabic-ExtraBold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-ExtraBold.ttf') format('truetype');
-    font-weight: 800; font-style: normal; font-display: swap;
-}
+/* === الخطوط === IBM Plex Sans Arabic (رخصة SIL OFL مجانية) تُحمّل من Google Fonts في base.html */
 
 /* === متغيرات التصميم === */
 :root {
@@ -68,7 +48,7 @@
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior: smooth; }
 body {
-    font-family: 'Bahij', 'Cairo', sans-serif;
+    font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
     line-height: 1.65;
     color: var(--text);
     background: var(--earth);
@@ -408,7 +388,7 @@ ul { list-style:none; }
     border: none;
     background: none;
     color: var(--text-muted);
-    font-family: 'Bahij', 'Cairo', sans-serif;
+    font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
     font-size: 15px;
     font-weight: 700;
     cursor: pointer;
@@ -868,7 +848,7 @@ ul { list-style:none; }
     flex:1;
     background: none; border: none;
     color: var(--text-light);
-    font-family: 'Bahij', 'Cairo', sans-serif;
+    font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
     font-size: 14px;
     padding: 8px 14px;
     outline: none;

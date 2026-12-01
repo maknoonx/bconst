@@ -3,11 +3,7 @@
    Palette taken from the project banner: deep navy + gold + cream
    ============================================================ */
 
-/* الخط الرسمي للشركة — Bahij TheSansArabic */
-@font-face { font-family: 'Bahij'; src: url('../fonts/Bahij_TheSansArabic-Plain.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-Plain.ttf') format('truetype'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Bahij'; src: url('../fonts/Bahij_TheSansArabic-SemiBold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Bahij'; src: url('../fonts/Bahij_TheSansArabic-Bold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'Bahij'; src: url('../fonts/Bahij_TheSansArabic-ExtraBold.woff2') format('woff2'), url('../fonts/Bahij_TheSansArabic-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+/* الخط: IBM Plex Sans Arabic (رخصة SIL OFL مجانية) يُحمّل من Google Fonts */
 
 :root {
     --pk-navy:    #0b1f36;
@@ -21,8 +17,8 @@
     --pk-ink:     #13212f;
     --pk-line:    rgba(198, 161, 94, .34);
     --pk-line-2:  rgba(198, 161, 94, .16);
-    --pk-serif:   'Bahij', 'Cairo', 'Segoe UI', sans-serif;
-    --pk-body:    'Bahij', 'Cairo', 'Segoe UI', sans-serif;
+    --pk-serif:   'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', sans-serif;
+    --pk-body:    'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', sans-serif;
     --pk-shadow:  0 30px 70px rgba(3, 10, 20, .45);
 }
 
